@@ -1,0 +1,4 @@
+[
+ { "id": "1", "name": "Asha", "email": "asha@example.com", "rating": 5, "message": "Great service!", "date": "2025-10-01T10:00:00Z" },
+ { "id": "2", "name": "Kumar", "email": "kumar@example.com", "rating": 3, "message": "It was okay.", "date": "2025-10-05T12:00:00Z" }
+]
